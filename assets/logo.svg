@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Servicios Legales en Reynosa">
+  <defs>
+    <linearGradient id="bz" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0C48C"/>
+      <stop offset=".55" stop-color="#C58B4E"/>
+      <stop offset="1" stop-color="#8A5427"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 3 57 17v30L32 61 7 47V17Z" fill="#0C0A08" stroke="url(#bz)" stroke-width="2.5" stroke-linejoin="round"/>
+  <g stroke="url(#bz)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M32 14v31"/>
+    <path d="M19 21h26"/>
+    <path d="M24 46h16"/>
+    <path d="M19 21 13 34h12Z" stroke-width="2"/>
+    <path d="m45 21-6 13h12Z" stroke-width="2"/>
+    <path d="M13 34c0 4 12 4 12 0M39 34c0 4 12 4 12 0"/>
+  </g>
+  <circle cx="32" cy="14" r="2.6" fill="#F58A1F"/>
+</svg>
